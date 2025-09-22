@@ -20,7 +20,7 @@ fetch( url, { method: `GET`} )
     for (const id of data) {
         document.querySelector(".left").innerHTML += `
             <div class="users" id="${id}">
-                <img src="/assets/image/avatar-03.jpg" alt="">
+                <img src="../../assets/image/avatar-03.jpg" alt="">
                 <h2>User ${id}</h2>
             </div>`
     }    
